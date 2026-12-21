@@ -60,13 +60,19 @@ DB-Migrate is now available to you via:
 
 ## Officially Supported Databases
 
-- Mysql (https://github.com/felixge/node-mysql)
+- MySQL and MariaDB — `npm install db-migrate-mysql`
+  (https://github.com/felixge/node-mysql)
   https://github.com/db-migrate/mysql
-- PostgreSQL (https://github.com/brianc/node-postgres)
+- PostgreSQL — `npm install db-migrate-pg`
+  (https://github.com/brianc/node-postgres)
   https://github.com/db-migrate/pg
-- sqlite3 (https://github.com/developmentseed/node-sqlite3)
+- sqlite3 — `npm install db-migrate-sqlite3`
+  (https://github.com/developmentseed/node-sqlite3)
   https://github.com/db-migrate/sqlite
-- Mongodb (https://github.com/mongodb/node-mongodb-native)
+- CockroachDB — `npm install db-migrate-cockroachdb`
+  https://db-migrate.readthedocs.io/en/latest/Drivers/cockroachdb/
+- MongoDB — `npm install db-migrate-mongodb`
+  (https://github.com/mongodb/node-mongodb-native)
   https://github.com/db-migrate/mongodb
 
 ## Connecting through an SSH tunnel
